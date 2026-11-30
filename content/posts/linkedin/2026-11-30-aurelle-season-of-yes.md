@@ -16,19 +16,11 @@ check: the 3 design solutions match the problem statement (style, details, compa
 ## Post
 It's the season of yes.
 
-Proposals, engagements, ring renewals. Somewhere right now, someone is scrolling through hundreds of rings at midnight, trying to find the one.
+Somewhere right now, someone is scrolling through hundreds of rings at midnight, trying to find the one.
 
-Most ring websites make it harder than it should be.
+Most ring websites make it harder. Grids that all look the same. Details nobody explains. No easy way to compare.
 
-Endless grids that all look the same. Words like carat and cut that nobody explains. No easy way to compare. So people close the tab, unsure, and tell themselves they'll come back next week.
-
-Choosing an engagement ring is one of the most emotional purchases a person will make. The shopping experience should feel that way too.
-
-So I designed AURELLE, a jewelry shopping experience built around confidence:
-
-1. Discovery that starts with your style, so you see fewer, better matches.
-2. Ring details explained in plain words.
-3. Side-by-side comparison, so picking between two favourites is easy.
+So I designed AURELLE, a ring shopping experience built around confidence. It starts with your style, explains every detail in plain words, and lets you compare favourites side by side.
 
 When people feel sure, they buy. When they feel lost, they leave.
 
