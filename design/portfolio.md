@@ -97,6 +97,12 @@ Behance profile: Product designer, available for freelance. 8 projects, 623 proj
 ---
 
 ## Not on Behance yet
+### AURELLE (engagement ring e-commerce, Nov 2026, self-initiated)
+- **Problem statement (from me):** choosing an engagement ring is emotional and significant, yet finding the perfect ring online can be overwhelming. Customers struggle to identify designs that match their personal style, understand product details, compare options and feel confident about their purchase.
+- **Goal:** a seamless, personalized jewelry shopping experience that helps customers discover, explore and select meaningful pieces with confidence.
+- **Posts used:** 2026-11-30 LinkedIn ("It's the season of yes").
+- **Facts from me:** _(the real features and screens, platform: web or mobile)_
+
 ## Personal portfolio website (live Nov 2026)
 - **Link:** _(add the live URL)_
 - **Built:** started June 2026, finished and live 2026-11-05. Designed and built by me because my developer was busy. Fully working.
