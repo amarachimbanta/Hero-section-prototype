@@ -5,7 +5,7 @@ status: draft
 pillar: personal / milestone
 structure: Bucket list with one item left (curiosity hook) + real wins + optimism + easy question. No follower numbers.
 source: my notes 2026-12-01 (2026 bucket list, all done but one; portfolio from scratch; Big_Hub Figma translation plugin; QuieTell; graduated; brand under my own name)
-check: the list items should match my real bucket list. Swap any that weren't on it.
+check: the list is achievements this year, not the bucket list items.
 ---
 
 ## Hook options
@@ -17,25 +17,27 @@ I wrote a bucket list at the start of 2026.
 
 It's December, and I've checked off everything except one.
 
-- Build my own portfolio, from scratch. Done.
-- Build a tool for designers. Done. Big_Hub, a Figma plugin that translates designs and speeds up multilingual projects.
-- Finish the case study I almost gave up on. Done.
-- Graduate. Done, even if I missed the ceremony.
-- Build my personal brand under my own name. Done.
+Along the way, this year also gave me things I'm proud of:
 
-Some of these took longer than I planned. Some happened in between rejections.
+- I built my own portfolio, from scratch.
+- I built Big_Hub, a Figma plugin that translates designs and speeds up multilingual projects.
+- I finished the case study I almost gave up on.
+- I graduated, even if I missed the ceremony.
+- I started building my personal brand under my own name.
 
-But looking at this list in December, I'm proud of the year. And very optimistic about what's next.
+Some of it took longer than I planned. Some of it happened in between rejections.
 
-As for the last one? I still have 30 days.
+Looking back this December, I'm grateful for the year. And very optimistic about what's next.
 
-What's one thing you checked off your list this year?
+As for that last item on the list? I still have 30 days.
+
+What's one thing you're proud of from this year?
 
 #Gratitude #ProductDesign #2026
 
 ## Visual
-A photo of my actual bucket list with the ticks (paper or notes app), the last item blurred. That makes people curious.
+A photo of me at my desk, or a collage of this year's work (portfolio, Big_Hub, QuieTell).
 
 ## Notes
-- Quotable line: "As for the last one? I still have 30 days."
+- Quotable line: "As for that last item on the list? I still have 30 days."
 - No follower numbers, on purpose. The hidden last item makes people comment their guesses.
