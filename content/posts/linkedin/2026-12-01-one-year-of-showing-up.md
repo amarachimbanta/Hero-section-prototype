@@ -3,42 +3,39 @@ date: 2026-12-01
 platform: linkedin
 status: draft
 pillar: personal / milestone
-structure: "Mirror lists" (Magali De Reu, swipe.md #1): a year ago vs today, with my real facts
-source: my logged facts (few hundred followers then, 4,600+ now, 500+ rejections June to Sept, built my portfolio and a Figma plugin, finished QuieTell)
-check: every line in both lists should feel true to me. Swap any that don't.
+structure: Bucket list with one item left (curiosity hook) + real wins + optimism + easy question. No follower numbers.
+source: my notes 2026-12-01 (2026 bucket list, all done but one; portfolio from scratch; Big_Hub Figma translation plugin; QuieTell; graduated; brand under my own name)
+check: the list items should match my real bucket list. Swap any that weren't on it.
 ---
 
 ## Hook options
-1. One year ago, I started showing up online.
-2. A year ago I had a few hundred followers and a pile of rejections.
-3. I'm not who I was a year ago, and I have proof.
+1. I wrote a bucket list at the start of 2026. I've checked off everything except one.
+2. 30 days left in 2026, and one thing left on my list.
 
 ## Post
-One year ago, I started showing up online.
+I wrote a bucket list at the start of 2026.
 
-A year ago, I:
-- had a few hundred followers
-- was sending applications and hearing nothing back
-- designed in Figma and handed it off
+It's December, and I've checked off everything except one.
 
-Today, I:
-- have 4,600+ people reading along
-- built my own portfolio site from scratch
-- designed and coded a Figma plugin that cut a task's time by over 80%
+- Build my own portfolio, from scratch. Done.
+- Build a tool for designers. Done. Big_Hub, a Figma plugin that translates designs and speeds up multilingual projects.
+- Finish the case study I almost gave up on. Done.
+- Graduate. Done, even if I missed the ceremony.
+- Build my personal brand under my own name. Done.
 
-The numbers grew. That isn't what I'm most grateful for.
+Some of these took longer than I planned. Some happened in between rejections.
 
-I'm braver now. I share the rejections and the wins. I build what I design. I'm better than who I was a year ago, and for once I can actually see it.
+But looking at this list in December, I'm proud of the year. And very optimistic about what's next.
 
-Thank you for being part of that.
+As for the last one? I still have 30 days.
 
-What's one way you're different from a year ago?
+What's one thing you checked off your list this year?
 
-#Gratitude #ProductDesign #PersonalGrowth
+#Gratitude #ProductDesign #2026
 
 ## Visual
-Two photos side by side: me a year ago and me now. Or my first LinkedIn post next to today's profile.
+A photo of my actual bucket list with the ticks (paper or notes app), the last item blurred. That makes people curious.
 
 ## Notes
-- Quotable line: "I'm better than who I was a year ago, and for once I can actually see it."
-- Fresh angle from the 4,600 post (Nov 26) and convocation post (Nov 19): this one is about who I've become, shown with real before/after facts.
+- Quotable line: "As for the last one? I still have 30 days."
+- No follower numbers, on purpose. The hidden last item makes people comment their guesses.
